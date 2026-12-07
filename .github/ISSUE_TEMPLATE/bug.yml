@@ -1,0 +1,27 @@
+name: Ошибка
+description: Что-то работает не так
+labels: [bug]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Система
+      options: [macOS, Windows]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Версия Prizma
+      placeholder: "1.1.0"
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось
+      description: Что ты сделал, что ожидал и что получилось. Если ошибка с YouTube — приложи ссылку на видео.
+    validations: { required: true }
+  - type: textarea
+    id: screens
+    attributes:
+      label: Скриншоты
+      description: Перетащи сюда картинки, если есть.

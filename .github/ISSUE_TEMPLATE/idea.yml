@@ -1,0 +1,10 @@
+name: Идея
+description: Предложить, что добавить или улучшить
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Что хочется
+      description: Опиши идею и зачем она тебе — как ты будешь этим пользоваться.
+    validations: { required: true }
